@@ -1,0 +1,20 @@
+# Model weights (too large for GitHub - auto-downloaded via gdown)
+mae_best.pth
+*.pth
+*.pt
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.env
+.venv
+venv/
+env/
+
+# Jupyter checkpoints
+.ipynb_checkpoints/
+
+# OS
+.DS_Store
+Thumbs.db
